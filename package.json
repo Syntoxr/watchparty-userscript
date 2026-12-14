@@ -49,6 +49,6 @@
   },
   "dependencies": {
     "remove": "^0.1.5",
-    "socket.io-client": "^4.7.2"
+    "socket.io-client": "^4.8.4"
   }
 }
